@@ -26,6 +26,7 @@ PlasmoidItem {
     switchWidth: inPanel ? Number.POSITIVE_INFINITY : Kirigami.Units.gridUnit * 16
     switchHeight: inPanel ? Number.POSITIVE_INFINITY : Kirigami.Units.gridUnit * 23
     Plasmoid.icon: "internet-web-browser-symbolic"
+    Plasmoid.backgroundHints: PlasmaCore.Types.ConfigurableBackground
     hideOnWindowDeactivate: !Plasmoid.configuration.pin
 
     // Only exists because the default CompactRepresentation doesn't expose
