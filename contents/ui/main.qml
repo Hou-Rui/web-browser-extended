@@ -385,8 +385,8 @@ PlasmoidItem {
                     }
                 }
 
-                onNavigationRequested: request => {
-                    var url = request.url;
+                onNewWindowRequested: request => {
+                    var url = request.requestedUrl;
 
                     if (request.userInitiated) {
                         Qt.openUrlExternally(url);
